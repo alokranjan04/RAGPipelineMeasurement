@@ -118,16 +118,16 @@ docker-compose up -d
 ## Screenshots
 
 ### Main Application Interface
-![Screenshot 1](Screenshot%202026-04-04%20114244.png)
+![Screenshot 1](images/Screenshot%202026-04-04%20114244.png)
 
 ### Document Processing and Retrieval
-![Screenshot 2](Screenshot%202026-04-04%20115004.png)
+![Screenshot 2](images/Screenshot%202026-04-04%20115004.png)
 
 ### Model Comparison and Analysis
-![Screenshot 3](Screenshot%202026-04-04%20115615.png)
+![Screenshot 3](images/Screenshot%202026-04-04%20115615.png)
 
 ### Advanced Features and Metrics
-![Screenshot 4](Screenshot%202026-04-04%20115945.png)
+![Screenshot 4](images/Screenshot%202026-04-04%20115945.png)
 
 ## Notes
 
