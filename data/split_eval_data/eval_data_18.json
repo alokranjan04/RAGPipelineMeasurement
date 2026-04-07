@@ -1,0 +1,8 @@
+{
+    "id": 18,
+    "question": "What are some recommended courses to build foundational knowledge in AI ethics during the first three months?",
+    "answer": "Recommended courses include Coursera 'AI Ethics' from the University of Helsinki, edX 'Ethics of AI' from the University of Helsinki, and the DeepLearning.AI 'AI Governance' short course.",
+    "contexts": [
+        "\u201cHow to get AI WFH jobs and get salary in dollars (No coding skills required)\u201d\n16\n1. Months 1\u20133: Foundational Knowledge\no Free: NIST AI RMF, EU AI Act summaries, Google Responsible AI Practices (online).\no Courses: Coursera \"AI Ethics\" (University of Helsinki), edX \"Ethics of AI\" (University of Helsinki),\nDeepLearning.AI \"AI Governance\" short course.\no Read: \"Weapons of Math Destruction,\" \"Atlas of AI.\"\n2. Months 4\u20137: Build Expertise & Portfolio\no Projects: Notion case studies \u2014 \"Bias audit of a hiring chatbot,\" \"Responsible AI policy for e-\ncommerce,\" red-teaming report on public LLM.\no Certifications: Certified AI Ethics Professional (CAEP), Responsible AI Practitioner (RAIP) from\nIAPP-like bodies, Google Responsible AI cert.\no Practice: Use Claude/Gemini for bias testing; document in public portfolios.\n3. Months 8\u201312: Network & Apply\no LinkedIn: Post weekly (e.g., \"Key takeaways from EU AI Act for Indian enterprises\"), connect with\n15\u201320 ethics professionals weekly.\no Join: AI Ethics India groups, Partnership on AI community.\no Apply: 15\u201325/week (remote filters + \"Responsible AI\" / \"AI Ethics Specialist\")."
+    ]
+}
